@@ -10,6 +10,7 @@
 """
 import argparse
 import base64
+import hashlib
 import json
 import os
 import re
@@ -271,6 +272,13 @@ def parse_one(uri):
     return d
 
 
+def stable_name(d):
+    """名字里带一个 endpoint 哈希后缀：同一节点每小时重跑名字不变，Loon 不会丢你的选择。"""
+    ident = f"{d['type']}|{d['server']}|{d['port']}|{d.get('uuid') or d.get('password') or ''}"
+    h = hashlib.sha1(ident.encode()).hexdigest()[:4]
+    return f"{d['name']}-{h}"[:60]
+
+
 def build_config(proxies):
     return {
         "mixed-port": 17890,
@@ -328,14 +336,18 @@ def main():
 
     log(f"[src] 去重后共 {len(uris)} 条")
 
-    proxies, keep_uri, kind = [], [], {}
-    for i, u in enumerate(uris):
+    proxies, keep_uri, kind, used = [], [], {}, set()
+    for u in uris:
         d = parse_one(u)
         if not d:
             continue
-        d["name"] = f"{i:04d}-{d['name']}"[:60]
+        name = stable_name(d)
+        while name in used:
+            name = stable_name(d)[:-4] + hashlib.sha1((u + str(len(used))).encode()).hexdigest()[:4]
+        used.add(name)
+        d["name"] = name
         proxies.append(d)
-        keep_uri.append((d["name"], u))
+        keep_uri.append((name, u))
         kind[d["type"]] = kind.get(d["type"], 0) + 1
 
     log(f"[parse] 可解析 {len(proxies)} 条 -> {kind}")
