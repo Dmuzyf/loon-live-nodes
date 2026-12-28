@@ -1,0 +1,126 @@
+{
+  "updated_utc": "2026-12-28T08:20:37Z",
+  "sources": {
+    "ripao": {
+      "fetched": 23,
+      "new": 23
+    },
+    "pawdroid": {
+      "fetched": 10,
+      "new": 10
+    },
+    "tsfly": {
+      "fetched": 201,
+      "new": 201
+    },
+    "nomorewalls": {
+      "fetched": 599,
+      "new": 599
+    },
+    "ermaozi": {
+      "fetched": 647,
+      "new": 218
+    },
+    "ssagg": {
+      "fetched": 200,
+      "new": 200
+    },
+    "freefq": {
+      "fetched": 15,
+      "new": 15
+    }
+  },
+  "parsed": 1047,
+  "alive_total": 637,
+  "kept": 120,
+  "kinds": {
+    "vless": 207,
+    "trojan": 12,
+    "ss": 463,
+    "anytls": 3,
+    "vmess": 312,
+    "hysteria2": 50
+  },
+  "best": [
+    {
+      "name": "0264-@OutlineReleasedKey #3",
+      "delay": 29
+    },
+    {
+      "name": "0914-🇺🇸[www.v2nodes.com] ss-US-1627... #1",
+      "delay": 46
+    },
+    {
+      "name": "1241-🇺🇸US-185.122.130.18-3112",
+      "delay": 46
+    },
+    {
+      "name": "0913-🇺🇸[www.v2nodes.com] ss-US-1627...",
+      "delay": 47
+    },
+    {
+      "name": "0919-🇺🇸[www.v2nodes.com] ss-US-1626... #3",
+      "delay": 61
+    },
+    {
+      "name": "1243-🇺🇸US-158.173.4.209-3064",
+      "delay": 62
+    },
+    {
+      "name": "0332-🇺🇸[www.v2nodes.com] vless-US-1... #1",
+      "delay": 67
+    },
+    {
+      "name": "0984-🇺🇸 美国 | USA #1",
+      "delay": 68
+    },
+    {
+      "name": "0916-🇺🇸[www.v2nodes.com] ss-US-1627... #3",
+      "delay": 83
+    },
+    {
+      "name": "1069-🇺🇸US-76.9.109.54-3282",
+      "delay": 83
+    },
+    {
+      "name": "1070-🇺🇸US-76.9.109.18-3285",
+      "delay": 83
+    },
+    {
+      "name": "1075-🇺🇸US-76.9.109.27-3291",
+      "delay": 83
+    },
+    {
+      "name": "1079-🇺🇸US-76.9.109.45-3276",
+      "delay": 83
+    },
+    {
+      "name": "1072-🇺🇸US-76.9.109.9-3287",
+      "delay": 84
+    },
+    {
+      "name": "1077-🇺🇸US-76.9.109.81-3284",
+      "delay": 85
+    },
+    {
+      "name": "1242-🇺🇸US-76.9.109.63-3290",
+      "delay": 85
+    },
+    {
+      "name": "0945-🇺🇸US_8|2.5MB/s",
+      "delay": 92
+    },
+    {
+      "name": "0536-美国3|@ripaojiedian",
+      "delay": 99
+    },
+    {
+      "name": "1052-🇺🇸US-40.27.216.18-3275",
+      "delay": 99
+    },
+    {
+      "name": "1065-🇺🇸US-40.27.216.72-3277",
+      "delay": 99
+    }
+  ]
+}
