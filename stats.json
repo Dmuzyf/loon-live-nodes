@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-30T07:58:32Z",
+  "updated_utc": "2026-12-30T16:46:34Z",
   "sources": {
     "ripao": {
       "fetched": 18,
       "new": 18
     },
     "pawdroid": {
-      "fetched": 7,
-      "new": 7
+      "fetched": 5,
+      "new": 5
     },
     "tsfly": {
       "fetched": 201,
       "new": 201
     },
     "nomorewalls": {
-      "fetched": 604,
-      "new": 603
+      "fetched": 560,
+      "new": 560
     },
     "ermaozi": {
-      "fetched": 631,
-      "new": 181
+      "fetched": 659,
+      "new": 247
     },
     "ssagg": {
       "fetched": 200,
@@ -30,96 +30,96 @@
       "new": 15
     }
   },
-  "parsed": 997,
-  "alive_total": 504,
+  "parsed": 1022,
+  "alive_total": 491,
   "kept": 120,
   "kinds": {
     "vless": 268,
-    "ss": 410,
-    "vmess": 252,
-    "trojan": 12,
-    "hysteria2": 55
+    "ss": 441,
+    "vmess": 247,
+    "trojan": 6,
+    "hysteria2": 60
   },
   "best": [
     {
+      "name": "🇺🇸[www.v2nodes.com] ss-US-1627... #3-27b9",
+      "delay": 18
+    },
+    {
       "name": "@OutlineReleasedKey #6-3303",
-      "delay": 39
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.144-0172-59c8",
-      "delay": 41
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.126-0173-6555",
-      "delay": 43
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.90-0215-f9d2",
-      "delay": 47
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.72-0192-4136",
-      "delay": 47
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.117-0171-de7f",
-      "delay": 52
-    },
-    {
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #1-92b4",
-      "delay": 54
-    },
-    {
-      "name": "🇨🇦CA-137.184.174.93-5426-a8e4",
-      "delay": 54
+      "delay": 22
     },
     {
       "name": "🇺🇸US-185.155.103.9-0203-0e07",
-      "delay": 58
+      "delay": 27
+    },
+    {
+      "name": "US9-344d",
+      "delay": 28
     },
     {
       "name": "🇺🇸US-185.155.103.209-5223-b181",
-      "delay": 64
+      "delay": 28
     },
     {
-      "name": "🇺🇸US-216.122.186.45-0189-71c0",
-      "delay": 65
+      "name": "🇺🇸 美国 | USA 4-b21a",
+      "delay": 37
     },
     {
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1626...-1cbd",
-      "delay": 66
+      "name": "🇺🇸US-62.169.132.9-0204-b4c9",
+      "delay": 42
     },
     {
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625...-e344",
-      "delay": 66
+      "name": "🇺🇸US-188.208.49.18-0199-3a34",
+      "delay": 47
     },
     {
-      "name": "🇨🇦CA-178.93.212.81-0183-fbb5",
-      "delay": 66
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.234-0187-7faf",
-      "delay": 66
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.225-0193-27bd",
-      "delay": 66
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #3-de7f",
+      "delay": 52
     },
     {
       "name": "🇨🇦CA-178.93.212.171-0166-acf3",
-      "delay": 66
+      "delay": 52
     },
     {
-      "name": "🇨🇦CA-178.93.212.189-0222-6ff4",
-      "delay": 66
+      "name": "🇺🇸[www.v2nodes.com] ss-US-1626...-15f0",
+      "delay": 53
     },
     {
-      "name": "🇨🇦CA-178.93.212.135-0205-850c",
-      "delay": 67
+      "name": "🇺🇸US-40.27.216.27-5326-52cf",
+      "delay": 53
     },
     {
-      "name": "🇨🇦CA-178.93.212.108-0178-2b94",
-      "delay": 67
+      "name": "🇺🇸US-40.27.216.18-0349-9926",
+      "delay": 53
+    },
+    {
+      "name": "🇨🇦CA-178.93.212.72-0192-4136",
+      "delay": 53
+    },
+    {
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1626... #1-af3f",
+      "delay": 54
+    },
+    {
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625...-e344",
+      "delay": 54
+    },
+    {
+      "name": "🇨🇦CA-178.93.212.153-0181-4e24",
+      "delay": 54
+    },
+    {
+      "name": "🇨🇦CA-178.93.212.216-0170-a627",
+      "delay": 54
+    },
+    {
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #1-92b4",
+      "delay": 55
+    },
+    {
+      "name": "🇺🇸US-40.27.216.9-0201-2943",
+      "delay": 55
     }
   ]
 }
